@@ -37,6 +37,11 @@ h2 { font-size: 22px; margin: 36px 0 8px; }
   background: var(--oro); color: #1a2240; font-weight: 800; text-decoration: none;
 }
 .boton:hover { background: #ffe08a; color: #1a2240; }
+.boton.yt { display: inline-flex; align-items: center; gap: 10px; }
+.aviso-yt {
+  display: flex; flex-wrap: wrap; align-items: center; gap: 6px 8px;
+  background: var(--panel); border: 1px solid var(--borde); border-radius: 12px; padding: 12px 16px; font-size: 15px;
+}
 .tarjetas { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 14px; margin-top: 26px; }
 .tarjeta { background: var(--panel); border: 1px solid var(--borde); border-radius: 14px; padding: 16px 18px; }
 .tarjeta b { display: block; margin-bottom: 4px; }
