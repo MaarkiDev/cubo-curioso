@@ -1,0 +1,51 @@
+:root {
+  --fondo: #070a14;
+  --panel: #111829;
+  --borde: #22304d;
+  --texto: #e8ecf5;
+  --suave: #9aa6bf;
+  --oro: #ffc94a;
+  --menta: #7cf5c5;
+}
+* { box-sizing: border-box; }
+html { color-scheme: dark; }
+body {
+  margin: 0;
+  font-family: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  background: radial-gradient(ellipse at 50% -10%, #1d2a4e 0%, var(--fondo) 55%) fixed;
+  color: var(--texto);
+  line-height: 1.65;
+}
+a { color: var(--oro); }
+a:hover { color: #ffe08a; }
+.envoltorio { max-width: 760px; margin: 0 auto; padding: 32px 22px 64px; }
+header.barra {
+  display: flex; align-items: center; justify-content: space-between; gap: 16px;
+  max-width: 1040px; margin: 0 auto; padding: 18px 22px;
+}
+.marca { display: flex; align-items: center; gap: 12px; text-decoration: none; color: var(--texto); font-weight: 800; letter-spacing: .3px; }
+.marca img { width: 40px; height: 40px; border-radius: 50%; }
+nav a { color: var(--suave); text-decoration: none; margin-left: 18px; font-size: 15px; }
+nav a:hover, nav a[aria-current="page"] { color: var(--texto); }
+.banner { width: 100%; max-width: 1040px; display: block; margin: 0 auto; border-radius: 18px; border: 1px solid var(--borde); }
+h1 { font-size: clamp(30px, 6vw, 46px); line-height: 1.1; margin: 28px 0 10px; letter-spacing: -.5px; }
+h1 span { color: var(--oro); }
+h2 { font-size: 22px; margin: 36px 0 8px; }
+.lema { color: var(--menta); font-family: ui-monospace, "JetBrains Mono", Consolas, monospace; font-size: 14px; letter-spacing: 3px; text-transform: uppercase; }
+.boton {
+  display: inline-block; margin-top: 18px; padding: 12px 22px; border-radius: 12px;
+  background: var(--oro); color: #1a2240; font-weight: 800; text-decoration: none;
+}
+.boton:hover { background: #ffe08a; color: #1a2240; }
+.tarjetas { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 14px; margin-top: 26px; }
+.tarjeta { background: var(--panel); border: 1px solid var(--borde); border-radius: 14px; padding: 16px 18px; }
+.tarjeta b { display: block; margin-bottom: 4px; }
+.tarjeta p { margin: 0; color: var(--suave); font-size: 15px; }
+.legal p, .legal li { color: #cdd5e6; }
+.fecha { color: var(--suave); font-size: 14px; }
+footer { border-top: 1px solid var(--borde); margin-top: 56px; padding-top: 18px; color: var(--suave); font-size: 14px; }
+footer a { color: var(--suave); }
+@media (max-width: 560px) {
+  header.barra { flex-direction: column; align-items: flex-start; gap: 8px; }
+  nav a { margin: 0 16px 0 0; font-size: 14px; }
+}
